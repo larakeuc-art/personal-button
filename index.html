@@ -1,0 +1,59 @@
+<html lang="sl">
+<head>
+ <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width,initial-scale=1" />
+ <style>
+ :root{
+ --bg: #c8b6d8; /* nežno vijolična polnitev */
+ --border: #5b2b78; /* temno vijoličen rob */
+ --text: #4e216a; /* temno vijoličen tekst */
+ }
+
+ body{
+ margin:0;
+ height:100vh;
+ display:grid;
+ place-items:center;
+ background:transparent; /* da se lepo zlije v embed */
+ font-family: "Georgia", "Times New Roman", serif;
+ }
+
+ .notion-btn{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+
+ padding: 18px 90px; /* velikost gumba */
+ border-radius: 18px; /* zaobljenost */
+ border: 2px solid var(--border);
+ background: var(--bg);
+
+ color: var(--text);
+ text-decoration:none;
+
+ font-size: 44px; /* velik tekst kot na sliki */
+ letter-spacing: 2px;
+
+ box-sizing:border-box;
+ cursor:pointer;
+ user-select:none;
+
+ transition: transform .08s ease, filter .15s ease;
+ }
+
+ .notion-btn:hover{ filter: brightness(1.03); }
+ .notion-btn:active{ transform: translateY(1px) scale(0.99); }
+ .notion-btn:focus-visible{
+ outline: 3px solid rgba(91,43,120,.35);
+ outline-offset: 4px;
+ }
+ </style>
+</head>
+<body>
+ <a class="notion-btn"
+ href="https://www.notion.so/PERSONAL-2ef3413626058060bef9c6abb57bb8ba?source=copy_link"
+ target="_blank" rel="noopener">
+ PERSONAL
+ </a>
+</body>
+</html>
